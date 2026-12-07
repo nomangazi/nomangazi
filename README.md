@@ -14,9 +14,9 @@ I build the parts of a product that have to work correctly every single time: AP
 
 ## About
 
-- 3+ years shipping backend systems for US health-tech products
+- 3+ years shipping backend systems for US health-tech products, including a 345K-user platform
 - Comfortable across **.NET** and **Laravel**, from API design to Docker deploys
-- Spec-first, AI-assisted workflow: write the spec, then build and test it with Claude Code
+- Spec-first workflow: write and review the rules, then build and test
 - Open to remote work
 
 <br/>
@@ -33,17 +33,17 @@ I build the parts of a product that have to work correctly every single time: AP
 
 ## Featured work
 
-**vibeRX** · 2026 – present<br/>
-Telehealth prescription platform built as a monorepo: Laravel API on Octane, Filament admin portal, and a Next.js patient portal. I work on Stripe subscription billing (including pause/resume), pharmacy order routing, a partner pharmacy integration, queue workers and the Docker setup.<br/>
-`Laravel 13` `Octane` `Filament` `Next.js` `PostgreSQL` `Redis` `Stripe` `Docker`
+**[VibeRX](https://noman.me/projects/viberx)** · 2026 – present<br/>
+Telehealth prescription platform: patient portal, admin portal and API in one repo. I build subscription billing (pause and resume), pharmacy order routing, a partner pharmacy integration and the one-command local setup. Every feature starts as a written, reviewed proposal.<br/>
+`Laravel` `Next.js` `PostgreSQL` `Redis` `Stripe` `Docker`
+
+**[Functional Movement Systems (FMS)](https://noman.me/projects/functional-movement-systems)** · 2026 – present<br/>
+Backend engineer and technical support for a fitness certification platform with 345K+ users. I keep production healthy (tickets, root causes, safe data fixes), maintain the scheduled cloud functions, databases and file storage (cloud + FTP), built the FMS Pro launch access rules and the nightly CRM sync, and I'm helping move the platform to Linux containers.<br/>
+`ASP.NET` `Azure Functions` `Azure SQL` `Blob Storage` `HubSpot`
 
 **[BeyondRxAid](https://noman.me/projects/beyondrxaid)** · 2023 – 2025<br/>
-HIPAA-compliant prescription management platform, rebuilt from an ASP.NET MVC monolith into ASP.NET Core 9 with real-time SignalR notifications and AWS KMS encryption. Also designed Auth0 sign-in for the mobile app (email OTP, phone and Google login) linked to verified member records.<br/>
-`.NET Core 9` `SQL Server` `Redis` `AWS KMS` `SignalR` `Auth0` `Docker`
-
-**Functional Movement Systems (FMS)** · 2024 – present<br/>
-Multi-platform health-tech system: a 40+ module admin portal, a 110-endpoint REST API and Azure WebJobs for automated billing. Built the FMS Pro launch access rules (academy, certified and trial membership logic) and maintain the HubSpot website theme.<br/>
-`ASP.NET Core` `Web API` `Angular 16` `Azure DevOps` `Azure SQL` `HubSpot`
+HIPAA-compliant prescription management platform, rebuilt from an ASP.NET MVC monolith into ASP.NET Core 9 with real-time notifications and encrypted health data. Also designed mobile app sign-in (email OTP, phone and Google) linked to verified member records.<br/>
+`.NET Core 9` `SQL Server` `Redis` `AWS` `Docker`
 
 More case studies at [noman.me](https://noman.me).
 
